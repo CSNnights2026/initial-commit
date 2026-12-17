@@ -8,7 +8,7 @@ services:
     environment:
       NODE_ENV: production
       PORT: 4000
-      DATABASE_URL: postgres://helpdesk:helpdesk@db:5432/helpdesk
+      MONGODB_URI: mongodb://db:27017/helpdesk
       FRONTEND_ORIGIN: http://localhost:8080
     depends_on:
       - db
@@ -23,15 +23,11 @@ services:
       - api
 
   db:
-    image: postgres:16-alpine
-    environment:
-      POSTGRES_USER: helpdesk
-      POSTGRES_PASSWORD: helpdesk
-      POSTGRES_DB: helpdesk
+    image: mongo:7
     ports:
-      - "5432:5432"
+      - "27017:27017"
     volumes:
-      - helpdesk_db:/var/lib/postgresql/data
+      - helpdesk_db:/data/db
 
 volumes:
   helpdesk_db:

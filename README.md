@@ -28,7 +28,6 @@ helpdesk/
 │   │   ├── config/
 │   │   ├── server.js
 │   │   └── app.js
-│   ├── migrations/
 │   ├── tests/
 │   ├── .env
 │   └── package.json
@@ -87,7 +86,7 @@ docker compose -f docker/docker-compose.yml up --build
 | ------- | ---- | --------------------------- |
 | web     | 8080 | Built frontend (nginx)      |
 | api     | 4000 | Express API                 |
-| db      | 5432 | PostgreSQL 16 (persistent)  |
+| db      | 27017 | MongoDB (persistent)        |
 
 ## Notes
 
