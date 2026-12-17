@@ -1,5 +1,7 @@
 # Helpdesk
 
+hello world
+
 A support/helpdesk application with a React + Vite frontend, an Express API backend, and a Docker setup for one-command local development.
 
 ## Project Structure
