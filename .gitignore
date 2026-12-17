@@ -11,6 +11,7 @@ build/
 .env.local
 .env.*.local
 !.env.example
+environments/
 
 # Logs
 logs/
